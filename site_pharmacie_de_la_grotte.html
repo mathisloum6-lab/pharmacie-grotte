@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharmacie de la Grotte</title>
+  <meta name="description" content="Pharmacie de la Grotte à Lourdes, 2 place Jeanne d'Arc : horaires, téléphone, services, conseils santé, pharmacie de garde, parapharmacie et contact." />
+  <meta name="keywords" content="Pharmacie de la Grotte, pharmacie Lourdes, pharmacie près de la Grotte de Lourdes, pharmacie Jeanne d'Arc Lourdes, parapharmacie Lourdes, pharmacie de garde Lourdes" />
+  <meta name="author" content="Pharmacie de la Grotte" />
+  <meta property="og:title" content="Pharmacie de la Grotte - Lourdes" />
+  <meta property="og:description" content="Votre pharmacie à Lourdes : conseils, ordonnances, parapharmacie, horaires et itinéraire." />
+  <meta property="og:type" content="website" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      font-size: 17px;
+      background: #f3f7f8;
+      color: #14313a;
+      line-height: 1.6;
+    }
+
+    header {
+      gap: 20px;
+      background: linear-gradient(135deg, #0d3f4a, #0f8f5f);
+      color: white;
+      padding: 24px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .announcement {
+      background: #fff7d6;
+      color: #5d4500;
+      text-align: center;
+      padding: 12px 8%;
+      font-weight: bold;
+      border-bottom: 1px solid #f0d46b;
+    }
+
+    .hero {
+      padding: 90px 8%;
+      background: linear-gradient(rgba(13, 63, 74, 0.75), rgba(15, 143, 95, 0.7));
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero img {
+      width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .hero h1 {
+      font-size: 46px;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 760px;
+      margin: 0 auto 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #0d3f4a;
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 6px;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    .section-title {
+      font-size: 36px;
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 40px;
+      color: #0d3f4a;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h3 {
+      color: #0f8f5f;
+      margin-bottom: 12px;
+    }
+
+    .about {
+      background: white;
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hours-contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .info-box {
+      font-size: 20px;
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    }
+
+    .info-box ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      margin-top: 18px;
+      padding: 0;
+      text-align: center;
+    }
+
+    .info-box li {
+      padding: 10px 14px;
+      background: #f8fcfd;
+      border-radius: 10px;
+      border: 1px solid #e2eef0;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .info-box li {
+      padding: 8px 0;
+      border-bottom: 1px solid #e5eee9;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .map-box {
+      background: white;
+      padding: 24px;
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+      margin-top: 24px;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 360px;
+      border: 0;
+      border-radius: 14px;
+      margin-top: 16px;
+    }
+
+    .route-btn {
+      display: inline-block;
+      background: #0d3f4a;
+      color: white;
+      padding: 13px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 16px;
+    }
+
+    .route-btn:hover {
+      background: #0f8f5f;
+    }
+
+    input, textarea {
+      font-size: 17px;
+      padding: 14px;
+      border: 1px solid #cde2d8;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      background: #0d3f4a;
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #0f8f5f;
+    }
+
+    .notice {
+      background: #e8fff4;
+      border-left: 5px solid #0f8f5f;
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+
+    .warning-notice {
+      background: #fff7d6;
+      border-left: 5px solid #d69e00;
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+
+    .review-box {
+      text-align: center;
+      background: white;
+      padding: 34px;
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+      background: white;
+    }
+
+    .gallery-caption {
+      text-align: center;
+      margin-top: 18px;
+      color: #31545c;
+    }
+
+    footer {
+      background: #173b2f;
+      color: white;
+      text-align: center;
+      padding: 28px 8%;
+    }
+
+    @media (max-width: 720px) {
+      header {
+        text-align: center;
+        justify-content: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+    }
+  
+    .services-compact{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:18px;
+      max-width:1100px;
+      margin:auto;
+    }
+    .svc{
+      min-width:160px;
+      max-width:180px;
+      line-height:1.4;
+      background:white;
+      border-radius:14px;
+      padding:20px 16px;
+      text-align:center;
+      box-shadow:0 6px 16px rgba(0,0,0,0.08);
+      font-weight:600;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+      border: 1px solid #e2eef0;
+    }
+
+    .svc:hover{
+      transform: translateY(-6px);
+      box-shadow:0 14px 28px rgba(0,0,0,0.14);
+      background:#f7fffb;
+    }
+
+    .svc i{
+      width:48px;
+      height:48px;
+      stroke:#0f8f5f;
+      transition:transform 0.3s ease, stroke 0.25s ease;
+      margin-bottom:12px;
+    }
+
+    .svc:hover i{
+      transform:scale(1.15) rotate(3deg);
+    }
+
+    .svc:nth-child(1):hover i{ stroke:#2e7d32; }
+    .svc:nth-child(2):hover i{ stroke:#c62828; }
+    .svc:nth-child(3):hover i{ stroke:#1565c0; }
+    .svc:nth-child(4):hover i{ stroke:#6a1b9a; }
+    .svc:nth-child(5):hover i{ stroke:#ef6c00; }
+    .svc:nth-child(6):hover i{ stroke:#00838f; }
+    .svc:nth-child(7):hover i{ stroke:#ad1457; }
+    .svc:nth-child(8):hover i{ stroke:#455a64; }
+    .svc-icon{
+      width:48px;
+      height:48px;
+      fill:none;
+      stroke:#0f8f5f;
+      stroke-width:1.8;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+      margin-bottom:12px;
+      transition: transform 0.25s ease, stroke 0.25s ease;
+    }
+
+    .svc:hover .svc-icon{
+      transform: scale(1.12);
+      stroke:#0d3f4a;
+    }
+
+    .svc small{
+      color:#55727a;
+      font-weight:400;
+    }
+
+  
+    .call-buttons{
+      display:grid;
+      gap:12px;
+      margin-top:18px;
+    }
+
+    .call-btn{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      background:#ffffff;
+      color:#0d3f4a;
+      padding:16px 18px;
+      border-radius:16px;
+      text-decoration:none;
+      border:1px solid #dcebed;
+      box-shadow:0 8px 20px rgba(13,63,74,0.08);
+      transition:transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .call-btn::after{
+      content:'Appeler';
+      background:#0d3f4a;
+      color:white;
+      padding:8px 14px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:600;
+      white-space:nowrap;
+    }
+
+    .call-btn:hover{
+      transform:translateY(-3px);
+      box-shadow:0 14px 28px rgba(13,63,74,0.14);
+      border-color:#0f8f5f;
+    }
+
+    .call-label{
+      display:block;
+      font-size:14px;
+      color:#607d84;
+      font-weight:500;
+      margin-bottom:2px;
+    }
+
+    .call-btn strong{
+      display:block;
+      font-size:19px;
+      color:#0d3f4a;
+      letter-spacing:0.2px;
+    }
+
+    .call-btn.emergency{
+      border-color:#f1c4c2;
+      background:#fffafa;
+    }
+
+    .call-btn.emergency::after{
+      content:'Appeler';
+      background:#b52b27;
+    }
+
+    .call-btn.emergency strong{
+      color:#b52b27;
+    }
+
+  
+    .quick-actions{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:16px;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    .quick-action{
+      background:white;
+      border:1px solid #dcebed;
+      border-radius:18px;
+      padding:22px;
+      text-align:center;
+      text-decoration:none;
+      color:#0d3f4a;
+      box-shadow:0 8px 20px rgba(13,63,74,0.08);
+      transition:0.25s ease;
+      font-weight:700;
+    }
+
+    .quick-action:hover{
+      transform:translateY(-5px);
+      box-shadow:0 14px 30px rgba(13,63,74,0.14);
+      border-color:#0f8f5f;
+    }
+
+    .quick-action small{
+      display:block;
+      margin-top:6px;
+      color:#607d84;
+      font-weight:400;
+    }
+
+    .faq{
+      max-width:900px;
+      margin:auto;
+      display:grid;
+      gap:14px;
+    }
+
+    .faq details{
+      background:white;
+      border-radius:14px;
+      padding:18px 20px;
+      box-shadow:0 6px 16px rgba(0,0,0,0.07);
+      border:1px solid #e1eeee;
+    }
+
+    .faq summary{
+      cursor:pointer;
+      font-weight:700;
+      color:#0d3f4a;
+    }
+
+    .faq p{
+      margin-top:12px;
+      color:#45666e;
+    }
+
+    .floating-call{
+      position:fixed;
+      right:22px;
+      bottom:22px;
+      background:#0d3f4a;
+      color:white;
+      padding:14px 20px;
+      border-radius:999px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow:0 12px 30px rgba(0,0,0,0.25);
+      z-index:999;
+      transition:0.2s ease;
+    }
+
+    .floating-call:hover{
+      transform:translateY(-3px);
+      background:#0f8f5f;
+    }
+
+    @media(max-width:720px){
+      .floating-call{
+        left:18px;
+        right:18px;
+        text-align:center;
+      }
+    }
+
+  
+    .hours{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      margin-top:12px;
+    }
+    .day{
+      display:flex;
+      justify-content:space-between;
+      background:#f8fcfd;
+      padding:12px 16px;
+      border-radius:10px;
+      border:1px solid #e2eef0;
+      font-size:18px;
+    }
+    .day span{
+      color:#607d84;
+    }
+    .day strong{
+      color:#0d3f4a;
+    }
+
+  
+    .contact-stack{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      margin-top:12px;
+    }
+
+    .contact-item{
+      background:#f8fcfd;
+      padding:12px 14px;
+      border-radius:10px;
+      border:1px solid #e2eef0;
+      font-size:18px;
+    }
+
+    .contact-item a{
+      color:#0d3f4a;
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    .contact-item a:hover{
+      text-decoration:underline;
+    }
+
+  
+    .infos-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:40px;
+      max-width:1000px;
+      margin:auto;
+    }
+
+  
+    .doc-number{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:16px 18px;
+      border-radius:14px;
+      background:#ffffff;
+      border:1px solid #e2eef0;
+      box-shadow:0 6px 14px rgba(0,0,0,0.06);
+      margin-bottom:10px;
+      gap:12px;
+    }
+
+    .doc-number .label{
+      font-size:15px;
+      color:#607d84;
+      font-weight:600;
+    }
+
+    .doc-number a{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      width:100%;
+      font-size:18px;
+      font-weight:600;
+      color:#0d3f4a;
+      text-decoration:none;
+      letter-spacing:0.2px;
+    }
+
+    .doc-number a:hover{
+      text-decoration:none;
+    }
+
+    .call-text{
+      background:#0d3f4a;
+      color:white;
+      padding:6px 12px;
+      border-radius:999px;
+      font-size:13px;
+      font-weight:600;
+      margin-left:10px;
+    }
+
+    .doc-number.urgent .call-text{
+      background:#b52b27;
+    }
+
+    .doc-number a:hover{
+      text-decoration:underline;
+    }
+
+    .doc-number a:hover{
+      text-decoration:underline;
+    }
+
+    .doc-number.urgent{
+      border-color:#f3c2c0;
+      background:#fff7f7;
+    }
+
+    .doc-number.urgent a{
+      color:#b52b27;
+    }
+
+  
+    .hours-pro{
+      display:flex;
+      flex-direction:column;
+      gap:26px;
+      margin-top:24px;
+      position:relative;
+    }
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      margin-top:16px;
+      position:relative;
+    }
+
+    .hours-pro::before{
+      content:"";
+      position:absolute;
+      left:50%;
+      top:0;
+      bottom:0;
+      width:2px;
+      background:linear-gradient(to bottom,#e8f0f2,transparent);
+      transform:translateX(-50%);
+      opacity:0.6;
+    }
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      margin-top:16px;
+    }
+
+    .hours-pro .row{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:22px 26px;
+      border-radius:16px;
+      background:rgba(255,255,255,0.75);
+      backdrop-filter:blur(8px);
+      border:1px solid rgba(232,240,242,0.8);
+      box-shadow:0 6px 16px rgba(0,0,0,0.04);
+      font-size:19px;
+      margin-bottom:6px;
+      position:relative;
+    }
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 20px;
+      border-radius:14px;
+      background:rgba(255,255,255,0.7);
+      backdrop-filter:blur(6px);
+      border:1px solid rgba(232,240,242,0.8);
+      box-shadow:0 4px 10px rgba(0,0,0,0.03);
+      font-size:18px;
+      margin-bottom:4px;
+      position:relative;
+    }
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 20px;
+      border-radius:14px;
+      background:#ffffff;
+      border:1px solid #e8f0f2;
+      box-shadow:0 4px 10px rgba(0,0,0,0.04);
+      font-size:18px;
+      margin-bottom:8px;
+      margin-bottom:6px;
+    }
+
+    .hours-pro .row span{
+      color:#6f8b92;
+      font-weight:500;
+      font-size:17px;
+    }
+
+    .hours-pro .row strong{
+      color:#0d3f4a;
+      text-align:right;
+      font-weight:500;
+      line-height:1.5;
+      font-size:18px;
+    }
+
+    .hours-pro .row.closed strong{
+      color:#b52b27;
+    }
+
+  
+    .reveal{
+      opacity:0;
+      transform:translateY(24px);
+      transition:opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+  </style>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement">
+    ✚ Information : pensez à vérifier les horaires et services disponibles avant votre déplacement.
+  </div>
+
+  <header>
+    <div class="logo">
+      <img src="ChatGPT Image 5 mai 2026, 14_26_36.png" alt="Logo Pharmacie de la Grotte" style="height:50px; display:block;" />
+    </div>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#services">Services</a>
+      <a href="#photos">Photos</a>
+      <a href="#garde">Garde</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#faq">FAQ</a>
+      <a href="#avis">Avis</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-text">
+        <h1>Votre pharmacie de proximité</h1>
+        <p>La Pharmacie de la Grotte vous accueille avec écoute, conseils et accompagnement pour votre santé au quotidien.</p>
+        <a class="btn" href="tel:+33562943110">Appeler la pharmacie</a>
+        <a class="btn" href="#photos">Voir la pharmacie</a>
+        <a class="btn" href="#ordonnance">Déposer une ordonnance</a>
+        <a class="btn" href="#contact">Nous contacter</a>
+      </div>
+      <img src="IMG_20260505_102758.jpg" alt="Façade de la Pharmacie de la Grotte" />
+    </section>
+
+    
+
+    <section id="services" class="reveal">
+  <h2 class="section-title">Nos services</h2>
+  <div class="services-compact">
+
+    <div class="svc">
+      <i data-lucide="cross"></i>
+      <p><strong>Ordonnances</strong><br><small>Délivrance rapide et sécurisée</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="heart-pulse"></i>
+      <p><strong>Conseils santé</strong><br><small>Accompagnement personnalisé</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="spray-can"></i>
+      <p><strong>Parapharmacie</strong><br><small>Hygiène, soins & bien-être</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="syringe"></i>
+      <p><strong>Vaccination</strong><br><small>Sans rendez-vous</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="bone"></i>
+      <p><strong>Orthopédie</strong><br><small>Produits adaptés</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="baby"></i>
+      <p><strong>Bébé</strong><br><small>Produits nourrisson</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="sparkles"></i>
+      <p><strong>Beauté</strong><br><small>Soins dermo</small></p>
+    </div>
+
+    <div class="svc">
+      <i data-lucide="package"></i>
+      <p><strong>Matériel</strong><br><small>Équipements santé</small></p>
+    </div>
+
+  </div>
+</section>
+
+    <section id="photos" class="reveal">
+      <h2 class="section-title">La pharmacie en images</h2>
+      <div class="gallery">
+        <img src="IMG_20260505_102758.jpg" alt="Façade de la Pharmacie de la Grotte à Lourdes" />
+        <img src="IMG_6329.jpeg" alt="Intérieur de la Pharmacie de la Grotte" />
+        <img src="IMG_6330.jpeg" alt="Rayons et espace parapharmacie de la Pharmacie de la Grotte" />
+      </div>
+      <p class="gallery-caption">Découvrez la façade, l’accueil et les espaces de soins et parapharmacie de la Pharmacie de la Grotte.</p>
+    </section>
+
+    <section id="garde" class="reveal">
+      <h2 class="section-title">Pharmacie de garde</h2>
+      <div class="about">
+        <p>
+          En dehors des horaires d’ouverture, une pharmacie de garde peut être disponible à Lourdes ou dans les environs.
+          Pour obtenir l’information la plus fiable, contactez les services officiels ou le commissariat/gendarmerie le plus proche.
+        </p>
+        <div class="warning-notice">
+          <strong>Urgence médicale :</strong> appelez le 15 ou le 112. Pour une pharmacie de garde, vérifiez toujours l’information avant de vous déplacer.
+        </div>
+        <a class="route-btn" href="https://www.google.com/search?q=pharmacie+de+garde+Lourdes" target="_blank" rel="noopener noreferrer">Trouver une pharmacie de garde</a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">À propos</h2>
+      <div class="about">
+        <p>
+          Bienvenue à la <strong>Pharmacie de la Grotte</strong>. Notre objectif est de vous accompagner avec professionnalisme,
+          bienveillance et disponibilité. Ce site vous permet de retrouver rapidement nos informations pratiques, nos services
+          et nos moyens de contact.
+        </p>
+        <div class="notice">
+          <strong>À personnaliser :</strong> ajoutez ici une petite présentation de l’équipe, l’adresse exacte, les horaires réels et le numéro de téléphone officiel.
+        </div>
+      </div>
+    </section>
+
+    <section id="infos" class="reveal">
+      <h2 class="section-title">Informations</h2>
+      <div class="infos-grid">
+
+        <div class="info-box">
+          <h3>Horaires</h3>
+          <div class="hours-pro">
+            <div class="row">
+              <span>Lundi - Vendredi</span>
+              <strong>9h - 12h30<br>14h - 19h30</strong>
+            </div>
+            <div class="row">
+              <span>Samedi</span>
+              <strong>9h - 12h30</strong>
+            </div>
+            <div class="row closed">
+              <span>Dimanche</span>
+              <strong>Fermé</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <h3>Coordonnées</h3>
+          <ul>
+            <li>Adresse : 2 place Jeanne d'Arc, Lourdes</li>
+            <li class="doc-number">
+              <span class="label">Pharmacie</span>
+              <a href="tel:+33562943110">05 62 94 31 10 <span class="call-text">Appeler</span></a>
+            </li>
+            <li class="doc-number">
+              <span class="label">Mobile</span>
+              <a href="tel:+33613032241">06 13 03 22 41 <span class="call-text">Appeler</span></a>
+            </li>
+            <li class="doc-number urgent">
+              <span class="label">Médecin de garde</span>
+              <a href="tel:116117">116 117 <span class="call-text">Appeler</span></a>
+            </li>
+            <li>Email : <a href="mailto:pharmaciedelagrotte@laposte.net">pharmaciedelagrotte@laposte.net</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="faq" class="reveal">
+      <h2 class="section-title">Questions fréquentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Le personnel parle-t-il plusieurs langues ?</summary>
+          <p>Oui, le personnel de la pharmacie peut accueillir et renseigner des patients dans plusieurs langues afin de faciliter la compréhension, notamment pour les visiteurs de passage à Lourdes.</p>
+        </details>
+        <details>
+          <summary>Doit-on prendre rendez-vous pour se faire vacciner ?</summary>
+          <p>Non, la vaccination peut être réalisée directement sans rendez-vous. Vous pouvez vous présenter à la pharmacie pendant les horaires d’ouverture.</p>
+        </details>
+
+        <details>
+          <summary>Est-il possible d’obtenir du matériel médical ?</summary>
+          <p>Oui, certains équipements et produits de matériel médical peuvent être proposés. Il est conseillé de se renseigner directement auprès de la pharmacie pour connaître la disponibilité.</p>
+        </details>
+
+        <details>
+          <summary>Peut-on récupérer un médicament pour une autre personne ?</summary>
+          <p>Oui, cela est possible dans certaines situations. Il est recommandé de venir avec l’ordonnance et les informations nécessaires.</p>
+        </details>
+
+        <details>
+          <summary>La pharmacie est-elle facilement accessible ?</summary>
+          <p>Notre Pharmacie est la plus proche des sanctuaires à 450 m et à 300 m de l'hôpital de Lourdes.</p>
+        </details>
+
+      </div>
+    </section>
+
+    <section id="avis" class="reveal">
+      <h2 class="section-title">Avis Google</h2>
+      <div class="review-box">
+        <h3>Votre avis compte</h3>
+        <p>Vous avez apprécié votre passage à la Pharmacie de la Grotte ? Vous pouvez laisser un avis pour aider les autres patients à nous trouver.</p>
+        <a class="route-btn" href="https://www.google.com/search?q=Pharmacie+de+la+Grotte+2+place+Jeanne+d%27Arc+Lourdes+avis" target="_blank" rel="noopener noreferrer">Voir ou laisser un avis Google</a>
+      </div>
+    </section>
+
+    <section id="ordonnance" class="reveal">
+      <h2 class="section-title">Envoyer une ordonnance</h2>
+      <div class="info-box">
+        <h3>Dépôt d’ordonnance en ligne</h3>
+        <p>Vous pouvez envoyer votre ordonnance à la pharmacie pour préparation à l’avance.</p>
+        <form onsubmit="sendPrescription(event)">
+          <input type="text" placeholder="Votre nom" required />
+          <input type="tel" placeholder="Votre téléphone" required />
+          <input type="file" accept="image/*,application/pdf" required />
+          <textarea placeholder="Informations complémentaires (optionnel)"></textarea>
+          <button type="submit">Envoyer mon ordonnance</button>
+        </form>
+        <p class="notice">⚠️ Fonctionnalité en démonstration : pour recevoir les ordonnances, connectez ce formulaire à un service gratuit (Formspree, Netlify Forms, etc.).</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="info-box">
+        <h3>Envoyer un message</h3>
+        <p>Ce formulaire est une maquette. Pour recevoir les messages, il faudra le connecter à un service gratuit comme Formspree, Google Forms ou Netlify Forms.</p>
+        <form onsubmit="sendMessage(event)">
+          <input type="text" placeholder="Votre nom" required />
+          <input type="email" placeholder="Votre email" required />
+          <textarea placeholder="Votre message" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-call" href="tel:+33562943110">Appeler la pharmacie</a>
+
+  <footer>
+    <p>© 2026 Pharmacie de la Grotte — Site vitrine gratuit</p>
+  </footer>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Pharmacy",
+      "name": "Pharmacie de la Grotte",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 place Jeanne d'Arc",
+        "addressLocality": "Lourdes",
+        "addressCountry": "FR"
+      },
+      "telephone": "+33562943110",
+      "email": "pharmaciedelagrotte@laposte.net",
+      "openingHours": [
+        "Mo-Fr 09:00-12:30",
+        "Mo-Fr 14:00-19:30",
+        "Sa 09:00-12:30"
+      ]
+    }
+  </script>
+
+  <script>
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealOnScroll = () => {
+      revealElements.forEach((element) => {
+        const position = element.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+
+        if (position < windowHeight - 80) {
+          element.classList.add('visible');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+
+    function sendPrescription(event) {
+      event.preventDefault();
+      alert("Votre ordonnance a été envoyée (simulation). La pharmacie vous contactera.");
+    }
+
+    function sendMessage(event) {
+      event.preventDefault();
+      alert("Merci pour votre message. Le formulaire doit encore être connecté pour recevoir les messages.");
+    }
+    lucide.createIcons();
+  </script>
+</body>
+</html>
